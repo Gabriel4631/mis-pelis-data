@@ -1,0 +1,14 @@
+[
+  {
+    "titulo": "Película de Prueba 1",
+    "desc": "Esta es una peli de prueba desde GitHub",
+    "poster": "https://via.placeholder.com/300x450/000000/FFFFFF?text=Poster+1",
+    "video": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+  },
+  {
+    "titulo": "Película de Prueba 2",
+    "desc": "Otra peli automática",
+    "poster": "https://via.placeholder.com/300x450/000000/FFFFFF?text=Poster+2",
+    "video": "https://flutter.github.io/assets-for-api-docs/assets/videos/butterfly.mp4"
+  }
+]
